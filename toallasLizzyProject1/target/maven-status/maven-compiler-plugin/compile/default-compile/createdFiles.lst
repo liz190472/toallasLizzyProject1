@@ -1,0 +1,8 @@
+com\mycompany\toallaslizzyproject1\api\UsuarioResource.class
+com\mycompany\toallaslizzyproject1\model\Producto.class
+com\mycompany\toallaslizzyproject1\api\ProductoResource.class
+com\mycompany\toallaslizzyproject1\api\MainApp.class
+com\mycompany\toallaslizzyproject1\util\ToallasLizzyProject1Util.class
+com\mycompany\toallaslizzyproject1\dao\ProductoDAO.class
+com\mycompany\toallaslizzyproject1\dao\UsuarioDAO.class
+com\mycompany\toallaslizzyproject1\model\Usuario.class
